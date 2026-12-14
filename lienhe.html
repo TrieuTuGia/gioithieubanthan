@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liên hệ | Nguyễn Văn Đức</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="nav">
+    <a class="brand" href="index.html"><span></span>Nguyễn Văn Đức</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Trang chủ</a></li>
+      <li><a href="truong.html">Trường THPT</a></li>
+      <li><a href="sothich.html">Sở thích</a></li>
+      <li><a href="thethao.html">Thể thao</a></li>
+      <li><a href="lienhe.html" class="active" aria-current="page">Liên hệ</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Đổi giao diện sáng/tối">🌙</button>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Mở menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="page-banner">
+    <div class="container banner-box">
+      <h1>Liên hệ &amp; Góp ý</h1>
+      <p>Nếu bạn muốn trao đổi về học tập, lập trình web hoặc giao lưu thể thao, hãy gửi lời nhắn cho mình nhé.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container two-col">
+      <div class="glass-card">
+        <h2 class="section-title">Gửi lời nhắn</h2>
+        <form class="form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">Họ và tên</label>
+            <input id="name" name="name" type="text" placeholder="Nhập họ tên của bạn">
+            <div class="error"></div>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="example@gmail.com">
+            <div class="error"></div>
+          </div>
+          <div class="field">
+            <label for="message">Lời nhắn</label>
+            <textarea id="message" name="message" rows="4" placeholder="Nội dung lời nhắn..."></textarea>
+            <div class="error"></div>
+          </div>
+          <button class="btn" type="submit">Gửi lời nhắn</button>
+          <div id="formResult" role="status"></div>
+        </form>
+      </div>
+
+      <div class="glass-card">
+        <h2 class="section-title">Thông tin sinh viên</h2>
+        <ul class="contact-list">
+          <li><b>Họ và tên:</b> Nguyễn Văn Đức</li>
+          <li><b>Mã sinh viên:</b> 233148201150</li>
+          <li><b>Lớp:</b> Công nghệ thông tin 3.K24</li>
+          <li><b>Trường:</b> Trường Đại học Hải Phòng</li>
+          <li><b>Địa chỉ:</b> Kiến Thụy, Hải Phòng</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 Nguyễn Văn Đức (MSV: 233148201150) — Lớp CNTT 3.K24, Trường Đại học Hải Phòng.</p>
+  </div>
+</footer>
+<button class="btn" id="toTop" type="button" aria-label="Lên đầu trang">↑ Lên đầu</button>
+<script src="js/script.js"></script>
+</body>
+</html>

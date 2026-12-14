@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sở thích | Nguyễn Văn Đức</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="nav">
+    <a class="brand" href="index.html"><span></span>Nguyễn Văn Đức</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Trang chủ</a></li>
+      <li><a href="truong.html">Trường THPT</a></li>
+      <li><a href="sothich.html" class="active" aria-current="page">Sở thích</a></li>
+      <li><a href="thethao.html">Thể thao</a></li>
+      <li><a href="lienhe.html">Liên hệ</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Đổi giao diện sáng/tối">🌙</button>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Mở menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="page-banner">
+    <div class="container banner-box">
+      <h1>Sở thích cá nhân</h1>
+      <p>Những hoạt động giúp mình giải trí, rèn sự tập trung và làm mới tinh thần sau giờ học.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="filters" role="group" aria-label="Lọc sở thích">
+        <button class="filter-btn active" data-filter="all" type="button">Tất cả</button>
+        <button class="filter-btn" data-filter="vandong" type="button">Vận động &amp; Kỹ năng</button>
+        <button class="filter-btn" data-filter="giaitri" type="button">Giải trí &amp; Khám phá</button>
+      </div>
+
+      <div class="grid-3">
+        <article class="card" data-cat="vandong">
+          <span class="emoji">⚽</span>
+          <h3>Đá bóng</h3>
+          <p class="muted">Hoạt động yêu thích giúp mình vận động hết mình, xả stress và gắn kết cùng bạn bè trên sân bóng.</p>
+          <span class="tag">Vận động &amp; Kỹ năng</span>
+        </article>
+
+        <article class="card" data-cat="vandong">
+          <span class="emoji">🎱</span>
+          <h3>Đá bida</h3>
+          <p class="muted">Buổi tối, cùng các bạn bè có thể đi cùng nhau chơi bộ môn bida này giúp tăng khả năng tập trung, sự kiên nhẫn và tư duy chiến thuật. Mang lại niềm vui tiếng cười đó là những gì môn thể thao này mang đến.</p>
+          <span class="tag">Vận động &amp; Kỹ năng</span>
+        </article>
+
+        <article class="card" data-cat="giaitri">
+          <span class="emoji">🎮</span>
+          <h3>Chơi game</h3>
+          <p class="muted">Chơi game giúp bản thân mình giải tỏa căng thẳng, rèn luyện tư duy logic, cải thiện phản xạ và kết nối xã hội</p>
+          <span class="tag">Giải trí &amp; Khám phá</span>
+        </article>
+
+        <article class="card" data-cat="giaitri">
+          <span class="emoji">🎬</span>
+          <h3>Xem phim</h3>
+          <p class="muted">Thường xem phim giải trí vào buổi tối để thư giãn, theo dõi cốt truyện hấp dẫn và đổi gió sau giờ học.</p>
+          <span class="tag">Giải trí &amp; Khám phá</span>
+        </article>
+
+        <article class="card" data-cat="giaitri">
+          <span class="emoji">🧳</span>
+          <h3>Du lịch</h3>
+          <p class="muted">Thích đi đây đó khám phá cảnh đẹp, ẩm thực địa phương và lưu lại những chuyến đi đáng nhớ cùng người thân, bạn bè.</p>
+          <span class="tag">Giải trí &amp; Khám phá</span>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 Nguyễn Văn Đức (MSV: 233148201150) — Lớp CNTT 3.K24, Trường Đại học Hải Phòng.</p>
+  </div>
+</footer>
+<button class="btn" id="toTop" type="button" aria-label="Lên đầu trang">↑ Lên đầu</button>
+<script src="js/script.js"></script>
+</body>
+</html>
